@@ -2,6 +2,15 @@ export const REPORTS_COOKIE = "reports_access";
 
 export const REPORTS = [
   {
+    slug: "nbl-wnbl-market-intelligence-2026",
+    title: "The NBL and WNBL in 2026: Crowds, Club Finances, and Partner Deals",
+    kicker: "NBL / WNBL · 2026",
+    dek: "Crowds, money, and rights in Australia's two national basketball leagues.",
+    file: "nbl-wnbl-market-intelligence-2026.pdf",
+    pages: 41,
+    published: "November 12, 2026",
+  },
+  {
     slug: "college-jersey-patches-2026",
     title: "College Jersey Patches in 2026: Deals, Buyers, and the New Commercial Market",
     kicker: "College · 2026",
