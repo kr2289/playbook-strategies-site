@@ -14,10 +14,10 @@ export const REPORTS = [
     slug: "college-jersey-patches-2026",
     title: "College Jersey Patches in 2026: Deals, Buyers, and the New Commercial Market",
     kicker: "College · 2026",
-    dek: "The first three months of college jersey patches: who bought, what they paid, and what is still for sale.",
+    dek: "132 patch partnerships at 108 schools, announced by November 27.",
     file: "college-jersey-patches-2026.pdf",
-    pages: 27,
-    published: "November 3, 2026",
+    pages: 30,
+    published: "December 1, 2026",
   },
   {
     slug: "wnba-market-intelligence-2026",
